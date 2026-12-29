@@ -2,18 +2,18 @@
   "name": "spinetics — Spring-physics motion for web interfaces",
   "short_name": "spinetics",
   "description": "153 micro-interactions for web apps, with a spring simulator.",
-  "start_url": "/",
+  "start_url": "/spinetics/",
   "display": "standalone",
   "background_color": "#0E0E10",
   "theme_color": "#0E0E10",
   "icons": [
     {
-      "src": "/apple-touch-icon.png",
+      "src": "/spinetics/apple-touch-icon.png",
       "sizes": "180x180",
       "type": "image/png"
     },
     {
-      "src": "/favicon.svg",
+      "src": "/spinetics/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml"
     }

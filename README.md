@@ -1,5 +1,7 @@
 # spinetics
 
+**Try it:** https://www.peterkibet.co.ke/spinetics/
+
 **153 cards · 153 CSS samples · 99 React samples**
 
 Every card lists its samples and includes a prompt. The 54 cards without React offer CSS and a prompt. Some interactions also use JavaScript.
@@ -10,7 +12,7 @@ Every card lists its samples and includes a prompt. The 54 cards without React o
 
 ```bash
 npm install
-npm run dev      # http://localhost:4321
+npm run dev      # http://localhost:4321/spinetics/
 npm run build    # static output -> ./dist
 npm run preview
 ```
