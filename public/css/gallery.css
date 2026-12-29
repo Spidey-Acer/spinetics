@@ -87,6 +87,11 @@
   color: var(--bone-dim);
   line-height: 1.45;
 }
+.card-foot .samples {
+  margin-top: 7px;
+  font-size: 11px;
+  color: var(--amber);
+}
 .view-code {
   flex-shrink: 0;
   font-family: var(--font-mono);

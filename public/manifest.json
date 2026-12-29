@@ -1,7 +1,7 @@
 {
   "name": "spinetics — Spring-physics motion for web interfaces",
   "short_name": "spinetics",
-  "description": "A library of spring-driven micro-interactions for web apps.",
+  "description": "153 micro-interactions for web apps, with a spring simulator.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0E0E10",
