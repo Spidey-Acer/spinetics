@@ -1,6 +1,10 @@
 # spinetics
 
-A gallery of **153 spring-physics micro-interactions** for web interfaces. Each effect ships with a live demo, a physics-style parameter readout, and copy-paste **CSS** + **React** code.
+**153 cards · 153 CSS samples · 99 React samples**
+
+Every card lists its samples and includes a prompt. The 54 cards without React offer CSS and a prompt. Some interactions also use JavaScript.
+
+**Quick preview** — Click **Card Resize** to see a fixed-duration CSS curve overshoot as the card opens. Open **View code** to compare the CSS and React versions. Then try **Release** in the separate spring simulator. Lower damping and release again to see the ball bounce longer. The sliders affect only the simulator.
 
 ## Develop
 
@@ -16,7 +20,7 @@ npm run preview
 ```
 src/
   pages/index.astro      # page shell: <head>, fonts, CSS links, scripts
-  content/body.html      # all markup (header, 153 cards, physics, footer),
+  content/body.html      # all markup (header, cards, physics, footer),
                          # imported raw so the embedded React snippets
                          # ({}, backticks, ${}) aren't parsed as Astro expressions
 public/
@@ -32,5 +36,8 @@ Markup lives in `src/content/body.html`. Each card is a `.card` block with a
 holding the CSS/React `<pre>` samples. Demo behaviour is wired by class name in
 `public/js/main.js`; styling for each demo is in the matching `public/css/effects-*.css`.
 
-Fonts (Archivo, Inter, JetBrains Mono) load from Google Fonts — self-host for
-zero external requests.
+Run `npm run check:cards` with Node alone to compare the totals above with the gallery and check each label, tab and sample.
+
+Archivo, Inter and JetBrains Mono are loaded from Google Fonts, so a visit sends a request to Google.
+
+Released under the [MIT licence](LICENSE).
